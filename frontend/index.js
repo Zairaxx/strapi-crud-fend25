@@ -48,6 +48,7 @@ const login = async () => {
             getData()
         }
     } catch {
+        
         console.log("Någonting gick fel!");
     }
 
